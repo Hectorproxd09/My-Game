@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mystic Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div id="hud-top" class="hud-panel">
+    <div class="hud-item"><span class="hud-label">Oleada</span><span id="level-text">1</span></div>
+    <div class="hud-item"><span class="hud-label">Puntaje</span><span id="score-text">0</span></div>
+    <div class="hud-item">
+      <span class="hud-label">Monedas</span>
+      <div class="coins-hud-container">
+        <img src="assets/coin.png" class="hud-coin-icon" alt="Monedas" />
+        <span id="coins-text">0</span>
+      </div>
+    </div>
+    <button id="open-shop-btn" class="hud-shop-btn">Tienda</button>
+  </div>
+
+  <div id="hud-left" class="hud-panel left-panel">
+    <div class="health-container">
+      <span class="stat-name">Vida</span>
+      <div class="health-bar-row">
+        <div class="stat-bar red-bar"><div id="health-bar" class="bar-fill"></div></div>
+        <div class="health-text-container">
+          <span id="current-health">100</span>/100
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel de la Tienda de Espadas -->
+  <div id="shop-panel" class="menu-panel hidden">
+    <div class="menu-card shop-card">
+      <h2>Tienda de Espadas</h2>
+      <div class="shop-coins">
+        <img src="assets/coin.png" class="hud-coin-icon" alt="Monedas" />
+        <span id="shop-coins-text">0</span>
+      </div>
+      <div id="shop-items" class="shop-items-grid">
+        <!-- Las espadas se generarán dinámicamente con JS -->
+      </div>
+      <div class="shop-actions">
+        <button id="close-shop-btn">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="game-over-panel" class="menu-panel hidden">
+    <div class="menu-card">
+      <h2>Fin de partida</h2>
+      <p id="game-over-text">Pulsa R para reintentar.</p>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>

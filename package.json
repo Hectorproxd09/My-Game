@@ -1,0 +1,15 @@
+{
+  "name": "mystic-arena",
+  "version": "0.1.0",
+  "description": "Prototipo top-down arena survival con estética de calabozo mágico.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^26.4.0"
+  }
+}
